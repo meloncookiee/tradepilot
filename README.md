@@ -5,8 +5,6 @@
 **프로젝트 페이지: https://meloncookiee.github.io/tradepilot/**
 
 - [시연 영상 (2분 45초)](https://meloncookiee.github.io/tradepilot/#video) · [파일](videos/TradePilot_demo.mp4)
-- [프로젝트 카드 (PDF, 1쪽)](docs/TradePilot_프로젝트카드_김종호.pdf)
-- [상세 결과 보고서 (PDF, 10쪽)](docs/TradePilot_상세결과보고서_김종호.pdf)
 
 ## 왜 필요한가
 
@@ -75,7 +73,6 @@ flowchart LR
 
 | 폴더 | 내용 |
 | --- | --- |
-| `docs/` | 프로젝트 카드, 상세 보고서 |
 | `results/` | 모델 비교, F1, 누수 점검, v5 평가, 해설 채점, 기능 테스트 보고서 |
 | `code/` | 내가 작성한 평가셋·프롬프트·학습·채점 코드 |
 | `index.html` | 프로젝트 소개 페이지 |
