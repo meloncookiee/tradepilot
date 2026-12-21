@@ -132,7 +132,7 @@
   <h1>영문 무역 문서를<br>읽고, 검산하고, 쉽게 설명</h1>
   <p class="lead">송장이나 발주서 한 장을 올리면 거래정보를 한글 표로 정리하고, 금액을 다시 계산하고, 쉬운 해설과 할 일을 만들어 줍니다. 문서는 사내 GPU 서버 안에서만 분석합니다.</p>
   <div class="example">
-    <div class="box"><small>입력</small>영문 송장 · 총액 15,961.93파운드로 잘못 인쇄됨<div class="chips"><span class="chip">PDF</span><span class="chip">스캔</span><span class="chip">사진</span></div></div>
+    <div class="box"><small>입력</small>영문 송장 · 총액 3,665.84파운드로 잘못 인쇄됨<div class="chips"><span class="chip">PDF</span><span class="chip">스캔</span><span class="chip">사진</span></div></div>
     <div class="arrow" aria-hidden="true">→</div>
     <div class="box out"><small>출력</small>계산한 총액은 15,691.93파운드. 송금 전에 거래처에 확인하세요<div class="chips"><span class="chip">거래정보 표</span><span class="chip">금액 검산</span><span class="chip">쉬운 해설</span><span class="chip">할 일</span></div></div>
   </div>
@@ -141,7 +141,7 @@
 
 <section id="problem"><div class="wrap">
   <h2>왜 필요한가</h2><p class="sub">해외 거래처가 보낸 영문 송장입니다. 무역이 처음인 실무자는 이 한 장에서 네 번 막힙니다.</p>
-  <div class="grid why"><figure><img src="images/trade-doc-points.png" alt="영문 송장 예시. 결제 조건 Net 30, 총액 15,961.93파운드, 송금 은행 정보, 비고 문장에 1번부터 4번까지 표시가 있다" loading="lazy" width="1200" height="1413"><figcaption>영문 송장 예시 (지어낸 거래)</figcaption></figure><div class="pts"><div class="card pt"><i>1</i><div><h3>이 돈을 언제까지 보내야 하나?</h3><p>Net 30은 "송장 날짜부터 30일 안에 지급"이라는 뜻입니다. 날짜가 적혀 있지 않아 직접 계산해야 합니다.</p></div></div><div class="card pt"><i>2</i><div><h3>총액이 맞나?</h3><p>이 송장의 총액은 270파운드 많게 인쇄되어 있습니다. 품목·할인·운송비·세금을 다시 더해 봐야 알 수 있습니다.</p></div></div><div class="card pt"><i>3</i><div><h3>어디로 보내야 하나?</h3><p>은행, IBAN, SWIFT를 한 글자도 틀리지 않고 옮겨야 합니다.</p></div></div><div class="card pt"><i>4</i><div><h3>따로 해야 할 일은 없나?</h3><p>발송 일정과 반품 수수료 같은 조건이 영어 문장 속에 들어 있습니다.</p></div></div></div></div>
+  <div class="grid why"><figure><img src="images/trade-doc-points.png" alt="영문 송장 예시. 인도 조건 FOB Felixstowe, 총액 3,665.84파운드, 송금 은행 정보, 비고 문장에 1번부터 4번까지 표시가 있다" loading="lazy" width="1200" height="1413"><figcaption>영문 송장 예시 (지어낸 거래)</figcaption></figure><div class="pts"><div class="card pt"><i>1</i><div><h3>운송비와 보험은 누가 내나?</h3><p>FOB Felixstowe는 "판매자가 펠릭스토우항에서 배에 실을 때까지 책임지고, 그 뒤 운임·보험은 구매자가 부담"이라는 뜻입니다.</p></div></div><div class="card pt"><i>2</i><div><h3>총액이 맞나?</h3><p>품목·운송비·세금을 더하면 3,656.84파운드인데 총액은 3,665.84파운드로 인쇄되어 있습니다. 다시 더해 봐야 9파운드 차이를 알 수 있습니다.</p></div></div><div class="card pt"><i>3</i><div><h3>어디로 보내야 하나?</h3><p>은행, IBAN, SWIFT를 한 글자도 틀리지 않고 옮겨야 합니다.</p></div></div><div class="card pt"><i>4</i><div><h3>따로 해야 할 일은 없나?</h3><p>발송 일정과 반품 수수료 같은 조건이 영어 문장 속에 들어 있습니다.</p></div></div></div></div>
   <h3 style="margin-top:32px">게다가 거래처마다 양식이 다릅니다</h3>
   <figure><img src="images/trade-doc-samples.jpg" alt="서로 다른 양식의 문서 3장. 왼쪽부터 송장, 발주서, 책상 위에서 찍은 송장 사진" loading="lazy" width="1600" height="745"><figcaption>송장, 발주서, 휴대폰으로 찍은 듯한 사진. 항목의 이름과 위치가 모두 달라, 정해진 위치만 읽는 방식으로는 값을 놓칩니다 (예시·합성 문서)</figcaption></figure>
   <div class="principle">번역기는 문장만 옮기고 금액이 맞는지는 확인하지 않습니다. 외부 AI 서비스에 올리면 단가와 계좌가 회사 밖으로 나갑니다. 그래서 읽기, 검산, 해설, 할 일 정리를 사내 서버 한 곳에서 처리하는 TradePilot을 만들었습니다.</div>
